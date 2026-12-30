@@ -1,5 +1,11 @@
 # Hospital Patient Encounter Analytics Dashboard
 
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white)
+![Metabase](https://img.shields.io/badge/Metabase-509EE3?style=flat-square&logo=metabase&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-0F9D88?style=flat-square&logo=databricks&logoColor=white)
+
+
 ## Project Overview
 This project explores an Electronic Health Record (EHR) dataset designed for a healthcare analytics challenge by Maven Analytics. The dataset contains detailed information on hospital encounters, including visit types, patient demographics, insurance coverage, and cost structures.
 
